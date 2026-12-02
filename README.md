@@ -198,9 +198,9 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=nishkha-ansi&show_icons=true&bg_color=0D1117&title_color=FF69B4&text_color=FFFFFF&icon_color=FF1493&border_color=FF69B4" alt="GitHub Stats"/>
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=nishkha-ansi&show_icons=true&bg_color=0D1117&title_color=FF69B4&text_color=FFFFFF&icon_color=FF1493&border_color=FF69B4" alt="GitHub Stats"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishkha-ansi&layout=compact&bg_color=0D1117&title_color=FF69B4&text_color=FFFFFF&border_color=FF69B4" alt="Top Languages"/>
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nishkha-ansi&layout=compact&bg_color=0D1117&title_color=FF69B4&text_color=FFFFFF&icon_color=FF1493&border_color=FF69B4" alt="Top Languages"/>
 
 <br><br>
 
@@ -214,7 +214,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nishkha-ansi&bg_color=0d1117&color=ff69b4&line=ff1493&point=ffffff&area=true&hide_border=true" alt="Activity Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nishkha-ansi&bg_color=0d1117&color=ff69b4&line=ff1493&point=ffffff&area=true&hide_border=true" alt="Contribution Activity Graph"/>
 
 </div>
 
