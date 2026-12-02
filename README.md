@@ -1,3 +1,13 @@
+## ♡ My Contribution Snake
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/nishkha-ansi/nishkha-ansi/output/github-snake.svg" alt="Pink contribution snake"/>
+
+</div>
+
+---
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:AD1457,50:C2185B,100:D63384&height=250&section=header&text=Nishkha%20Ansi&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20AI%20Enthusiast%20%E2%80%A2%20Aspiring%20Researcher&descSize=17&descAlignY=58"/>
